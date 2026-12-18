@@ -52,7 +52,7 @@ bindsym XF86MonBrightnessUp exec --no-startup-id brightnessctl set 5%+
 exec_always --no-startup-id setxkbmap -layout us,gr,de -option grp:alt_shift_toggle
 
 # Wallpaper (requires feh: sudo pacman -S feh). Put your image at ~/Pictures/wallpaper.jpg
-exec_always --no-startup-id feh --bg-fill ~/Pictures/Wallpapers/1721933991304099.jpg 
+exec_always --no-startup-id feh --no-fehbg --bg-fill ~/Pictures/Wallpapers/1721933991304099.jpg 
 
 # Apply the Cinnamon GTK theme, icons, cursor and fonts (from Cinnamon's gsettings)
 # to GTK apps such as nemo. Requires: sudo pacman -S cinnamon-settings-daemon
